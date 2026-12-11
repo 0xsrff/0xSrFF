@@ -25,12 +25,16 @@ surface changes, and connects findings to the evidence behind them. It covers
 asset discovery, exposure review, finding lifecycle management, risk
 assessment, and reporting.
 
+![0xsff dashboard](assets/0xsff-cli.png)
+
 ### 0xMOB — Android APK Static Security Analysis
 
 0xMOB is a local-first platform for static review of Android application
 packages. It examines manifest data, permissions, components, certificates, and
 code-level indicators, then produces evidence-backed findings and reports. It
 does not execute APKs or perform dynamic analysis.
+
+![0xMOB dashboard](assets/0xmob.png)
 
 ### CVE Alert — Vulnerability Intelligence and Alerting
 
