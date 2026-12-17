@@ -47,7 +47,15 @@ exploitation context so teams can focus on events that warrant attention.
 Application security, attack surface visibility, vulnerability intelligence,
 static analysis, and local-first security systems.
 
----
+## Contact
 
-All featured projects are proprietary. Their source code is private and not
-publicly available. Security testing is performed only with authorization.
+For 0xsff EASM and 0xMOB licensing or pricing inquiries, security engagements,
+freelance work, collaborations, or professional opportunities, feel free to
+reach out.
+
+**Email:** 0xsrff@proton.me
+
+## Disclaimer
+
+All featured projects are proprietary. Source code is private and not publicly
+available. Security testing is performed only with authorization.
