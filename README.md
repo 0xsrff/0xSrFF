@@ -53,7 +53,8 @@ For 0xsff EASM and 0xMOB licensing or pricing inquiries, security engagements,
 freelance work, collaborations, or professional opportunities, feel free to
 reach out.
 
-**Email:** 0xsrff@proton.me
+**Email:** khantkhantt404@gmail.com
+**Phone:** +959 794 059 988
 
 ## Disclaimer
 
